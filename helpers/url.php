@@ -1,5 +1,5 @@
 <?php
-    $BASE_URL =  "https://" . $_SERVER['SERVER_NAME'] . dirname($_SERVER['REQUEST_URI'] . '?') . '/';
+    $BASE_URL =  "http://" . $_SERVER['SERVER_NAME'] . dirname($_SERVER['REQUEST_URI'] . '?') . '/';
   
    /* $_SERVER['SERVER_NAME'] = Variavel superglobal que retorno o domínio;
       dirname = Retorna o diretório pai do caminho informado;
